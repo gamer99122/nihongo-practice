@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f0e8">
+  <meta name="description" content="第 1 週日文加強練習：100 題逐題作答，聚焦動詞、時間、疑問句與助詞。">
+  <title>日文加強練習｜第 1 週 100 題</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="questions.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div>
+        <p class="eyebrow">NIHONGO PRACTICE · WEEK 01</p>
+        <h1>日文加強練習</h1>
+        <p class="subtitle">先在心裡作答，再點開答案。每天練幾題也很好。</p>
+      </div>
+      <div class="header-count" aria-label="本週共有 100 題"><strong>100</strong><span>道原創練習題</span></div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="overview" aria-labelledby="overview-title">
+      <div>
+        <h2 id="overview-title">第 1 週 · 機場與交通</h2>
+        <p>依第 01 週小考與錯題設計。進度只保存在這台裝置的瀏覽器。</p>
+      </div>
+      <div class="stats" aria-label="練習進度">
+        <p><strong id="known-count">0</strong><span>已會</span></p>
+        <p><strong id="retry-count">0</strong><span>待加強</span></p>
+        <p><strong id="unseen-count">100</strong><span>未標記</span></p>
+      </div>
+    </section>
+
+    <section class="practice" aria-labelledby="practice-title">
+      <div class="toolbar">
+        <div>
+          <label for="filter">練習範圍</label>
+          <select id="filter">
+            <option value="all">全部 100 題</option>
+            <option value="verb">動詞變化 · 40 題</option>
+            <option value="time">時間讀法 · 25 題</option>
+            <option value="question">疑問句 · 20 題</option>
+            <option value="particle">助詞 · 15 題</option>
+            <option value="retry">待加強的題目</option>
+          </select>
+        </div>
+        <button id="reset" class="text-button" type="button">清除所有進度</button>
+      </div>
+
+      <div id="empty" class="empty" hidden>
+        <h2>目前沒有待加強的題目</h2>
+        <p>可以切回「全部 100 題」繼續練習。</p>
+      </div>
+
+      <article id="card" class="card" aria-labelledby="practice-title">
+        <div class="card-top">
+          <p id="category" class="category"></p>
+          <p id="position" class="position"></p>
+        </div>
+        <div class="progress-track" aria-hidden="true"><span id="progress-fill"></span></div>
+        <p id="status" class="status"></p>
+        <h2 id="practice-title" class="question-title" tabindex="-1">題目</h2>
+        <p id="prompt" class="prompt"></p>
+        <p id="context" class="context" lang="ja"></p>
+
+        <details id="answer-box" class="answer-box">
+          <summary>顯示答案與解析</summary>
+          <div class="answer-content">
+            <p class="answer-label">參考答案</p>
+            <p id="answer" class="answer" lang="ja"></p>
+            <p id="explanation" class="explanation"></p>
+          </div>
+        </details>
+
+        <div id="rate-actions" class="rate-actions" hidden>
+          <button id="retry" class="secondary" type="button">再練一次</button>
+          <button id="known" class="primary" type="button">我會了</button>
+        </div>
+        <nav class="card-nav" aria-label="題目切換">
+          <button id="previous" type="button">← 上一題</button>
+          <button id="next" type="button">下一題 →</button>
+        </nav>
+      </article>
+    </section>
+  </main>
+
+  <footer class="wrap footer">
+    <p>個人學習練習題，依第 1 週筆記原創編寫；與 RyuuuTV、Hahow 無關。</p>
+  </footer>
+</body>
+</html>
+
